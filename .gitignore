@@ -1,0 +1,13 @@
+# Dépendances
+node_modules/
+
+# Build (sortie de Vite)
+dist/
+
+# Logs & système
+*.log
+.DS_Store
+Thumbs.db
+
+# Local (ne pas committer les fichiers de session Claude Code)
+.claude/settings.local.json

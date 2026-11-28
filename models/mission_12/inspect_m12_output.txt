@@ -1,0 +1,278 @@
+﻿00:03.531  blend            | Read blend: "G:\Projets\Luxesleep\models\mission_12\LUXESLEEP_Mission_12.blend"
+======================================================================
+LUXESLEEP MISSION 12D - INSPECTION LECTURE SEULE
+======================================================================
+Blender : 5.3.0
+Fichier : G:\Projets\Luxesleep\models\mission_12\LUXESLEEP_Mission_12.blend
+
+======================================================================
+SCENES
+======================================================================
+- scene 'Scene' (camera: Camera, monde: World)
+
+======================================================================
+COLLECTIONS (hierarchie)
+======================================================================
+* Scene Collection
+  * Collection   [objets: Cube, Light, Camera]
+  * LuxeSleep_Root
+    * Mattress   [objets: mattress]
+    * Mattress_Cover   [objets: mattress_cover_top, skirt_L, skirt_R, skirt_F, skirt_B, corner_0, corner_1, corner_2, corner_3]
+    * Pillow_Covers   [objets: pillow_cover_1, pillow_cover_2]
+Collections existant dans la base de donnees : ['Collection', 'LuxeSleep_Root', 'Mattress', 'Mattress_Cover', 'Pillow_Covers']
+
+======================================================================
+TOUS LES OBJETS
+======================================================================
+- 'Camera' | type=CAMERA | visible
+- 'corner_0' | type=MESH | visible
+- 'corner_1' | type=MESH | visible
+- 'corner_2' | type=MESH | visible
+- 'corner_3' | type=MESH | visible
+- 'Cube' | type=MESH | visible
+- 'Light' | type=LIGHT | visible
+- 'mattress' | type=MESH | visible
+- 'mattress_cover_top' | type=MESH | visible
+- 'pillow_cover_1' | type=MESH | visible
+- 'pillow_cover_2' | type=MESH | visible
+- 'skirt_B' | type=MESH | visible
+- 'skirt_F' | type=MESH | visible
+- 'skirt_L' | type=MESH | visible
+- 'skirt_R' | type=MESH | visible
+
+======================================================================
+DETAILS DES MESHES
+======================================================================
+
+### OBJET MESH: corner_0
+  parent : None
+  position : [0.85, -0.15, 0.95]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [0.1, 0.3, 0.1]
+  dimensions (avec modificateurs) : [0.1, 0.3, 0.1]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: corner_1
+  parent : None
+  position : [0.85, -0.15, -0.95]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [0.1, 0.3, 0.1]
+  dimensions (avec modificateurs) : [0.1, 0.3, 0.1]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: corner_2
+  parent : None
+  position : [-0.85, -0.15, 0.95]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [0.1, 0.3, 0.1]
+  dimensions (avec modificateurs) : [0.1, 0.3, 0.1]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: corner_3
+  parent : None
+  position : [-0.85, -0.15, -0.95]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [0.1, 0.3, 0.1]
+  dimensions (avec modificateurs) : [0.1, 0.3, 0.1]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: Cube
+  parent : None
+  position : [0.0, 0.0, 0.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [1.0, 1.0, 1.0]
+  dimensions (avec modificateurs) : [2.0, 2.0, 2.0]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['UVMap']
+  materiaux (slots) : ['Material']
+
+### OBJET MESH: mattress
+  parent : None
+  position : [0.0, -0.1, 0.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [1.8, 0.2, 2.0]
+  dimensions (avec modificateurs) : [1.8, 0.2, 2.0]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['mattress_material']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: mattress_cover_top
+  parent : None
+  position : [0.0, 0.025, 0.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [1.8, 0.05, 2.0]
+  dimensions (avec modificateurs) : [1.8, 0.05, 2.0]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: pillow_cover_1
+  parent : None
+  position : [-0.5, 0.4, 0.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [0.7, 0.1, 0.5]
+  dimensions (avec modificateurs) : [0.7, 0.1, 0.5]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: pillow_cover_2
+  parent : None
+  position : [0.5, 0.4, 0.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [0.7, 0.1, 0.5]
+  dimensions (avec modificateurs) : [0.7, 0.1, 0.5]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: skirt_B
+  parent : None
+  position : [-0.9, -0.15, 0.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [0.02, 0.3, 2.0]
+  dimensions (avec modificateurs) : [0.02, 0.3, 2.0]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: skirt_F
+  parent : None
+  position : [0.9, -0.15, 0.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [0.02, 0.3, 2.0]
+  dimensions (avec modificateurs) : [0.02, 0.3, 2.0]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: skirt_L
+  parent : None
+  position : [0.0, -0.15, 1.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [1.8, 0.3, 0.02]
+  dimensions (avec modificateurs) : [1.8, 0.3, 0.02]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+### OBJET MESH: skirt_R
+  parent : None
+  position : [0.0, -0.15, -1.0]
+  rotation : deg [0.0, 0.0, 0.0]
+  echelle  : [1.8, 0.3, 0.02]
+  dimensions (avec modificateurs) : [1.8, 0.3, 0.02]
+  sommets=8  aretes=12  faces=6
+  faces par n-gon : [(4, 6)]
+  couches UV : ['CarteUV']
+  materiaux (slots) : ['fabric']
+  modificateur : Bevel type=BEVEL viewport=True render=True  width=0.019999999552965164 segments=2
+
+======================================================================
+ANALYSE TOPOLOGIQUE - CANDIDATS RELIEF
+======================================================================
+
+### mattress
+  valence des sommets (nb aretes -> nb sommets) : [(3, 8)]
+  faces vers +Z (normale>0.8) : 1 (z local de 0.500 a 0.500)
+     ex. face 5 : n-verts=4 centre=[0.000, 0.000, 0.500] mat=0
+  faces vers -Z (normale<-0.8) : 1
+  box bounds monde : x [-0.900..0.900] y [-0.200..0.000] z [-1.000..1.000]
+  etendue 2D du dessus (locale) : largeur X=0.000  profondeur Y=0.000
+
+### mattress_cover_top
+  valence des sommets (nb aretes -> nb sommets) : [(3, 8)]
+  faces vers +Z (normale>0.8) : 1 (z local de 0.500 a 0.500)
+     ex. face 5 : n-verts=4 centre=[0.000, 0.000, 0.500] mat=0
+  faces vers -Z (normale<-0.8) : 1
+  box bounds monde : x [-0.900..0.900] y [0.000..0.050] z [-1.000..1.000]
+  etendue 2D du dessus (locale) : largeur X=0.000  profondeur Y=0.000
+
+### pillow_cover_1
+  valence des sommets (nb aretes -> nb sommets) : [(3, 8)]
+  faces vers +Z (normale>0.8) : 1 (z local de 0.500 a 0.500)
+     ex. face 5 : n-verts=4 centre=[0.000, 0.000, 0.500] mat=0
+  faces vers -Z (normale<-0.8) : 1
+  box bounds monde : x [-0.850..-0.150] y [0.350..0.450] z [-0.250..0.250]
+  etendue 2D du dessus (locale) : largeur X=0.000  profondeur Y=0.000
+
+### pillow_cover_2
+  valence des sommets (nb aretes -> nb sommets) : [(3, 8)]
+  faces vers +Z (normale>0.8) : 1 (z local de 0.500 a 0.500)
+     ex. face 5 : n-verts=4 centre=[0.000, 0.000, 0.500] mat=0
+  faces vers -Z (normale<-0.8) : 1
+  box bounds monde : x [0.150..0.850] y [0.350..0.450] z [-0.250..0.250]
+  etendue 2D du dessus (locale) : largeur X=0.000  profondeur Y=0.000
+
+======================================================================
+MATERIAUX
+======================================================================
+
+### fabric  (type=?)
+   node BSDF_PRINCIPLED 'BSDF guidée'
+   node OUTPUT_MATERIAL 'Sortie matériau'
+   Base Color : (0.8, 0.8, 0.8, 1.0)
+   Metallic : 0.0
+   Roughness : 0.5
+   Normal : (0.0, 0.0, 0.0)
+
+### Material  (type=?)
+   node OUTPUT_MATERIAL 'Material Output'
+   node BSDF_PRINCIPLED 'Principled BSDF'
+   Base Color : (0.8, 0.8, 0.8, 1.0)
+   Metallic : 0.0
+   Roughness : 0.5
+   Normal : (0.0, 0.0, 0.0)
+
+### mattress_material  (type=?)
+   node BSDF_PRINCIPLED 'BSDF guidée'
+   node OUTPUT_MATERIAL 'Sortie matériau'
+   Base Color : (0.8, 0.8, 0.8, 1.0)
+   Metallic : 0.0
+   Roughness : 0.5
+   Normal : (0.0, 0.0, 0.0)
+
+======================================================================
+IMAGES / TEXTURES
+======================================================================
+- Render Result (0x0)
+- Viewer Node (256x256)
+
+======================================================================
+FIN DE L'INSPECTION
+======================================================================
+Aucune modification n'a ete effectuee. Le fichier n'a pas ete sauvegarde.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
